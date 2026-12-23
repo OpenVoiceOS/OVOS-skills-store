@@ -1,6 +1,6 @@
 {
-  "skill_id": "ovos-skill-convert.andlo",
-  "source": "https://github.com/andlo/ovos-skill-convert",
+  "skill_id": "ovos-skill-convert.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-convert",
   "package_name": "ovos-skill-convert",
   "name": "Unit Converter",
   "description": "Local, offline unit conversion - no cloud dependency, no API key. Covers length, mass, temperature, time, speed, area, volume, angle, density, pressure, force, energy, power, torque, acceleration, concentration, computer, and flow.",
@@ -16,9 +16,9 @@
     "units",
     "measurement"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-convert/main/icon.png",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-convert/main/icon.png",
   "images": [],
-  "license": "gpl-3.0",
+  "license": "apache-2.0",
   "extra_plugins": {
     "core": [],
     "PHAL": [],
@@ -27,5 +27,5 @@
     "media": [],
     "gui": []
   },
-  "author": "andlo"
+  "author": "emkay-voice"
 }

@@ -1,6 +1,6 @@
 {
-  "skill_id": "ovos-skill-calculator.andlo",
-  "source": "https://github.com/andlo/ovos-skill-calculator",
+  "skill_id": "ovos-skill-calculator.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-calculator",
   "package_name": "ovos-skill-calculator",
   "name": "Calculator",
   "description": "A basic calculator - add, subtract, multiply, divide, percentages, squares, square roots. Fully offline.",
@@ -14,9 +14,9 @@
     "math",
     "arithmetic"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-calculator/main/icon.png",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calculator/main/icon.png",
   "images": [],
-  "license": "gpl-3.0",
+  "license": "apache-2.0",
   "extra_plugins": {
     "core": [],
     "PHAL": [],
@@ -25,5 +25,5 @@
     "media": [],
     "gui": []
   },
-  "author": "andlo"
+  "author": "emkay-voice"
 }

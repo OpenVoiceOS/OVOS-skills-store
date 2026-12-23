@@ -1,6 +1,6 @@
 {
-  "skill_id": "ovos-skill-math-practice.andlo",
-  "source": "https://github.com/andlo/ovos-skill-math-practice",
+  "skill_id": "ovos-skill-math-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-math-practice",
   "package_name": "ovos-skill-math-practice",
   "name": "Math Practice",
   "description": "Math practice for kids - counting, times table recitation, and interactive quizzes across addition, subtraction, multiplication, division, and percentages. Fully offline.",
@@ -22,9 +22,9 @@
     "quiz",
     "kids"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-math-practice/main/icon.png",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-practice/main/icon.png",
   "images": [],
-  "license": "gpl-3.0",
+  "license": "apache-2.0",
   "extra_plugins": {
     "core": [],
     "PHAL": [],
@@ -33,5 +33,5 @@
     "media": [],
     "gui": []
   },
-  "author": "andlo"
+  "author": "emkay-voice"
 }

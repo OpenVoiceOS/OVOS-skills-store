@@ -1,6 +1,6 @@
 {
-  "skill_id": "ovos-skill-intercom.andlo",
-  "source": "https://github.com/andlo/ovos-skill-intercom",
+  "skill_id": "ovos-skill-intercom.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-intercom",
   "package_name": "ovos-skill-intercom",
   "name": "Intercom",
   "description": "LAN intercom - send a spoken message to a named OVOS device on the same network. Speak-only, never executes commands on the receiving device.",
@@ -15,9 +15,9 @@
     "messaging",
     "lan"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-intercom/main/icon.png",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-intercom/main/icon.png",
   "images": [],
-  "license": "gpl-3.0",
+  "license": "apache-2.0",
   "extra_plugins": {
     "core": [],
     "PHAL": [],
@@ -26,5 +26,5 @@
     "media": [],
     "gui": []
   },
-  "author": "andlo"
+  "author": "emkay-voice"
 }

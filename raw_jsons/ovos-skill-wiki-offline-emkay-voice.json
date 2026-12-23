@@ -1,6 +1,6 @@
 {
-  "skill_id": "ovos-skill-wiki-offline.andlo",
-  "source": "https://github.com/andlo/ovos-skill-wiki-offline",
+  "skill_id": "ovos-skill-wiki-offline.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-wiki-offline",
   "package_name": "ovos-skill-wiki-offline",
   "name": "Wiki Offline",
   "description": "Offline general-knowledge lookup covering Wikipedia's ~10,000 Level 4 Vital Articles. English, Spanish, and French are native; any other language is answered via on-demand offline translation. No internet connection needed.",
@@ -15,9 +15,9 @@
     "offline",
     "reference"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-wiki-offline/main/icon.png",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-wiki-offline/main/icon.png",
   "images": [],
-  "license": "gpl-3.0",
+  "license": "apache-2.0",
   "extra_plugins": {
     "core": [],
     "PHAL": [],
@@ -26,5 +26,5 @@
     "media": [],
     "gui": []
   },
-  "author": "andlo"
+  "author": "emkay-voice"
 }

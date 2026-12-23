@@ -1,6 +1,6 @@
 {
-  "skill_id": "ovos-skill-network-scanner.andlo",
-  "source": "https://github.com/andlo/ovos-skill-network-scanner",
+  "skill_id": "ovos-skill-network-scanner.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-network-scanner",
   "package_name": "ovos-skill-network-scanner",
   "name": "Network Scanner",
   "description": "Discovers devices on your own local network via mDNS/Bonjour plus a ping+ARP+MAC-vendor sweep. Fully offline, no root required.",
@@ -16,9 +16,9 @@
     "discovery",
     "lan"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-network-scanner/main/icon.png",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-network-scanner/main/icon.png",
   "images": [],
-  "license": "gpl-3.0",
+  "license": "apache-2.0",
   "extra_plugins": {
     "core": [],
     "PHAL": [],
@@ -27,5 +27,5 @@
     "media": [],
     "gui": []
   },
-  "author": "andlo"
+  "author": "emkay-voice"
 }

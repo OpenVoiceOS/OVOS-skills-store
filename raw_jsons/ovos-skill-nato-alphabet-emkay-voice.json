@@ -1,6 +1,6 @@
 {
-  "skill_id": "ovos-skill-nato-alphabet.andlo",
-  "source": "https://github.com/andlo/ovos-skill-nato-alphabet",
+  "skill_id": "ovos-skill-nato-alphabet.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-nato-alphabet",
   "package_name": "ovos-skill-nato-alphabet",
   "name": "NATO Alphabet",
   "description": "Spells a word using the NATO/ICAO phonetic alphabet - Alfa, Bravo, Charlie. Fully offline, pure lookup table.",
@@ -14,9 +14,9 @@
     "phonetic alphabet",
     "utility"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-nato-alphabet/main/icon.png",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-nato-alphabet/main/icon.png",
   "images": [],
-  "license": "gpl-3.0",
+  "license": "apache-2.0",
   "extra_plugins": {
     "core": [],
     "PHAL": [],
@@ -25,5 +25,5 @@
     "media": [],
     "gui": []
   },
-  "author": "andlo"
+  "author": "emkay-voice"
 }

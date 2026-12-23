@@ -1,6 +1,6 @@
 {
-  "skill_id": "ovos-skill-morse-code.andlo",
-  "source": "https://github.com/andlo/ovos-skill-morse-code",
+  "skill_id": "ovos-skill-morse-code.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-morse-code",
   "package_name": "ovos-skill-morse-code",
   "name": "Morse Code",
   "description": "Encodes text to Morse code, played as generated audible beeps. Fully offline, nothing recorded.",
@@ -13,9 +13,9 @@
     "novelty",
     "ham radio"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-morse-code/main/icon.png",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-morse-code/main/icon.png",
   "images": [],
-  "license": "gpl-3.0",
+  "license": "apache-2.0",
   "extra_plugins": {
     "core": [],
     "PHAL": [],
@@ -24,5 +24,5 @@
     "media": [],
     "gui": []
   },
-  "author": "andlo"
+  "author": "emkay-voice"
 }

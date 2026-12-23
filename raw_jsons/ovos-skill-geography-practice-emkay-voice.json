@@ -1,6 +1,6 @@
 {
-  "skill_id": "ovos-skill-geography-practice.andlo",
-  "source": "https://github.com/andlo/ovos-skill-geography-practice",
+  "skill_id": "ovos-skill-geography-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
   "package_name": "ovos-skill-geography-practice",
   "name": "Geography Practice",
   "description": "Geography practice - quizzes and teach-then-practice for capitals, continents, and country borders across 194 UN member states. Fully offline.",
@@ -18,9 +18,9 @@
     "quiz",
     "kids"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geography-practice/main/icon.png",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png",
   "images": [],
-  "license": "gpl-3.0",
+  "license": "apache-2.0",
   "extra_plugins": {
     "core": [],
     "PHAL": [],
@@ -29,5 +29,5 @@
     "media": [],
     "gui": []
   },
-  "author": "andlo"
+  "author": "emkay-voice"
 }
