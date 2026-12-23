@@ -1,6 +1,6 @@
 {
-  "skill_id": "ovos-skill-geometry-practice.andlo",
-  "source": "https://github.com/andlo/ovos-skill-geometry-practice",
+  "skill_id": "ovos-skill-geometry-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geometry-practice",
   "package_name": "ovos-skill-geometry-practice",
   "name": "Geometry Practice",
   "description": "Geometry practice - quizzes and teach-then-practice for glossary terms, formulas, and Pythagoras' theorem. Fully offline.",
@@ -17,9 +17,9 @@
     "math",
     "quiz"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geometry-practice/main/icon.png",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry-practice/main/icon.png",
   "images": [],
-  "license": "gpl-3.0",
+  "license": "apache-2.0",
   "extra_plugins": {
     "core": [],
     "PHAL": [],
@@ -28,5 +28,5 @@
     "media": [],
     "gui": []
   },
-  "author": "andlo"
+  "author": "emkay-voice"
 }
